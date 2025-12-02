@@ -1,0 +1,321 @@
+/* -------------------------------------------------------
+   1. COLOR VARIABLES
+------------------------------------------------------- */
+:root {
+    --color-primary-dark: #054a59;
+    --color-accent-blue: #0A69D2;
+    --color-text: #222;
+    --color-text-light: #aaa;
+    --color-bg-dark: #2c3e50;
+    --color-bg-light: #fff;
+    --color-border-light: #eee;
+}
+
+/* -------------------------------------------------------
+   2. GLOBAL STYLES
+------------------------------------------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: var(--color-text);
+    background: var(--color-bg-light);
+    line-height: 1.6;
+}
+
+section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* -------------------------------------------------------
+   3. HEADER
+------------------------------------------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid var(--color-border-light);
+    background: var(--color-bg-light);
+}
+
+.header-logo {
+    height: 45px;
+    width: auto;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--color-text);
+    font-size: 0.95em;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: var(--color-accent-blue);
+}
+
+/* -------------------------------------------------------
+   4. BUTTONS
+------------------------------------------------------- */
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 22px;
+    color: white;
+    background: var(--color-accent-blue);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.95em;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    background: #004b99;
+}
+
+/* -------------------------------------------------------
+   5. HERO SECTION
+------------------------------------------------------- */
+.hero-image-split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 30px;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-image-split h1 {
+    font-size: 3em;
+    color: var(--color-primary-dark);
+    margin-bottom: 15px;
+    line-height: 1.1;
+}
+
+.hero-subtext {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.hero-illustration {
+    width: 45%;
+    height: 300px;
+    background: #f0f0f0;
+    border-radius: 10px;
+}
+
+/* -------------------------------------------------------
+   6. VALUE PROPOSITION
+------------------------------------------------------- */
+.section-title-centered {
+    text-align: center;
+    font-size: 2em;
+    color: var(--color-primary-dark);
+    margin-bottom: 45px;
+}
+
+.value-grid-icons {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    text-align: center;
+}
+
+.value-item-icon {
+    width: 30%;
+    padding: 20px;
+    border: 1px solid var(--color-border-light);
+    border-radius: 6px;
+}
+
+.icon-placeholder {
+    display: block;
+    font-size: 2em;
+    color: var(--color-accent-blue);
+    margin-bottom: 10px;
+}
+
+/* -------------------------------------------------------
+   7. PROOF SECTION
+------------------------------------------------------- */
+.proof-section {
+    padding: 60px 30px;
+}
+
+.proof-grid {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 30px;
+}
+
+.proof-quote-block {
+    width: 45%;
+    display: flex;
+    align-items: center;
+}
+
+.avatar-placeholder {
+    width: 60px;
+    height: 60px;
+    background: #ccc;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.quote-text {
+    margin: 0;
+    font-size: 1.1em;
+    color: #555;
+    font-style: italic;
+}
+
+.proof-stats-block {
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 50px;
+    border-left: 1px solid var(--color-border-light);
+}
+
+.stat-number {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: var(--color-primary-dark);
+}
+
+.stat-label {
+    font-size: 0.9em;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* -------------------------------------------------------
+   8. DARK SPLIT SECTION
+------------------------------------------------------- */
+.split-section-dark {
+    background: var(--color-bg-dark);
+    color: white;
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.section-nav {
+    margin-bottom: 35px;
+}
+
+.footer-nav-link {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.split-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.split-card {
+    background: #3e5163;
+    padding: 30px;
+    width: 40%;
+    text-align: left;
+    border-radius: 8px;
+}
+
+.split-card h3 {
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+.split-card p {
+    color: var(--color-text-light);
+}
+
+.social-icons-footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-text-light {
+    font-size: 0.8em;
+    color: var(--color-text-light);
+    max-width: 800px;
+    margin: 25px auto 10px;
+}
+
+/* -------------------------------------------------------
+   9. RESPONSIVE ADJUSTMENTS
+------------------------------------------------------- */
+@media (max-width: 900px) {
+
+    .hero-image-split {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content,
+    .hero-illustration {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .proof-grid {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .proof-quote-block,
+    .proof-stats-block {
+        width: 100%;
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .split-cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .split-card {
+        width: 85%;
+    }
+}
+
+@media (max-width: 600px) {
+    .value-grid-icons {
+        flex-direction: column;
+    }
+
+    .value-item-icon {
+        width: 90%;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .nav a {
+        margin: 0 8px;
+    }
+}
